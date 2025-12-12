@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 4</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="w-full mx-auto">
+      <form class="bg-slate-100 p-5 rounded shadow-md">
+        <h1 class="text-2xl font-bold mb-4">
+          📏 Tính Diện Tích, Chu Vi Hình Chữ Nhật
+        </h1>
+        <div class="bg-white border-l-4 border-blue-600 p-5 mb-3">
+          <p class="font-bold">💡Công thức</p>
+          <p>Diện tích = chiều dài * chiều rộng</p>
+          <p>Chu vi = 2 * (chiều dài + chiều rộng)</p>
+        </div>
+
+        <div class="mb-4">
+          <label for="chieuDai" class="block text-sm font-medium text-gray-700"
+            >Chiều dài:</label
+          >
+          <input
+            type="number"
+            id="chieuDai"
+            class="mt-1 block w-full p-2 border border-gray-300 rounded"
+            placeholder="Nhập chiều dài"
+            required
+          />
+        </div>
+
+        <div class="mb-4">
+          <label for="chieuRong" class="block text-sm font-medium text-gray-700"
+            >Chiều rộng:</label
+          >
+          <input
+            type="number"
+            id="chieuRong"
+            class="mt-1 block w-full p-2 border border-gray-300 rounded"
+            placeholder="Nhập chiều rộng"
+            required
+          />
+        </div>
+
+        <button
+          type="button"
+          id="btnTinhDienTichChuVi"
+          class="bg-blue-500 text-white px-4 py-2 rounded cursor-pointer"
+        >
+          Tính Diện Tích, Chu Vi
+        </button>
+
+        <div
+          class="bg-green-100 border-l-4 border-green-500 text-green-700 p-4 mt-3"
+          role="alert"
+        >
+          <p class="font-bold">👉 Kết quả</p>
+          <p id="resultTinhDienTichChuVi"></p>
+        </div>
+      </form>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/bai4.js"></script>
+  </body>
+</html>
